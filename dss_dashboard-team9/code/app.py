@@ -237,7 +237,7 @@ if selected_crimes:
     data_filtered = data_filtered[data_filtered['CrimeType'].isin(selected_crimes)]
 
 
-filtered = data_filtered.rename(columns = {"WijkenEnBuurten" : "NeighbourhoodID"}) #TODO: luka and i used different variable names for dataset so they need to be changed to the same later on and then this can be removed
+filtered = data_filtered.rename(columns = {"WijkenEnBuurten" : "NeighbourhoodID"}) #TODO: Co-author A and i used different variable names for dataset so they need to be changed to the same later on and then this can be removed
 
 #MAIN DASHBOARD CODE
 
@@ -290,7 +290,7 @@ else:
             delta_color="inverse"
         )
 
-#Luka's metrics
+#Co-author A's metrics
 monthly = filtered.groupby("Month", as_index=False)["RegisteredCrimes"].sum()
 by_neighborhood = filtered.groupby(["NeighbourhoodID", "Neighbourhood Name"], as_index=False)["RegisteredCrimes"].sum()
 total = int(filtered["RegisteredCrimes"].sum())
