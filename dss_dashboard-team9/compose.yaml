@@ -1,7 +1,0 @@
-services:
-  dashboard:
-    build: .
-    container_name: utrecht-crime-dashboard
-    ports:
-      - "8501:8501"
-    restart: unless-stopped
